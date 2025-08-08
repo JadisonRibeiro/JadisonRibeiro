@@ -1,16 +1,16 @@
-## Hi there 👋
+## Olá 👋
+🔭 Atualmente estou em transição de carreira para a área de Tecnologia da Informação, com foco em desenvolvimento web e criação de landing pages.
 
-<!--
-**JadisonRibeiro/JadisonRibeiro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌱 Estou aprendendo tecnologias modernas como HTML, CSS, JavaScript e explorando frameworks para criar sites mais rápidos, atrativos e funcionais.
 
-Here are some ideas to get you started:
+👯 Procuro colaborar em projetos criativos e inovadores que unam design e dados para gerar impacto real.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🤔 Busco ajuda com dicas e boas práticas para evoluir como desenvolvedor web e criar sites de alta performance.
+
+💬 Pode me perguntar sobre tendências tecnológicas, criação de sites e como unir estética com funcionalidade.
+
+📫 Como me encontrar: [seu e-mail] | [LinkedIn/GitHub link]
+
+😄 Pronomes: Ele/Dele
+
+⚡ Curiosidade: Sou apaixonado por conhecimento — acredito que a inovação acontece quando a curiosidade encontra a ação.
