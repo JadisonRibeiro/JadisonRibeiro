@@ -1,5 +1,5 @@
 ## Olá 👋
-🔭 Atualmente estou em transição de carreira para a área de Tecnologia da Informação, com foco em desenvolvimento web e criação de landing pages.
+🔭 Atualmente estou em transição de carreira para a área de Tecnologia da Informação, com foco em desenvolvimento web e criação de sites.
 
 🌱 Estou aprendendo tecnologias modernas como HTML, CSS, JavaScript e explorando frameworks para criar sites mais rápidos, atrativos e funcionais.
 
@@ -9,8 +9,6 @@
 
 💬 Pode me perguntar sobre tendências tecnológicas, criação de sites e como unir estética com funcionalidade.
 
-📫 Como me encontrar: [seu e-mail] | [LinkedIn/GitHub link]
-
-😄 Pronomes: Ele/Dele
+📫 Como me encontrar: jadisonribeiro1996@gmail.com
 
 ⚡ Curiosidade: Sou apaixonado por conhecimento — acredito que a inovação acontece quando a curiosidade encontra a ação.
