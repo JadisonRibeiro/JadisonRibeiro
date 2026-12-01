@@ -85,8 +85,6 @@ const jadison = {
 
 <div align="center">
 
-### 💬 Vamos construir algo juntos?
-
 Projetos com **IA**, **dados** ou um produto pra sair do papel —<br/>
 me chama no [**LinkedIn**](https://www.linkedin.com/in/jadison-silva-ribeiro-9681641a1) ou por [**email**](mailto:jadisonribeiro1996@gmail.com).
 
