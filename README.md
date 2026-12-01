@@ -1,92 +1,153 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Jadison%20Ribeiro&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Dados%20%E2%80%A2%20IA%20%E2%80%A2%20Vibecoding&descAlignY=58&descSize=18" width="100%"/>
+<img src="assets/banner.svg" alt="Jadison Ribeiro — Software Engineer" width="100%"/>
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Transformo+dados+em+decis%C3%B5es+%F0%9F%93%8A;Construo+com+IA+no+fluxo+de+trabalho+%F0%9F%A4%96;Power+BI+%7C+SQL+%7C+Python+%7C+Pipelines+de+dados;Do+dado+bruto+ao+dashboard+%F0%9F%9A%80" alt="Typing SVG" /></a>
+<br/>
 
-<a href="https://www.linkedin.com/in/jadison-silva-ribeiro-9681641a1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:jadisonribeiro1996@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.instagram.com/jadison_s_ribeiro"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/></a>
+<img src="https://img.shields.io/badge/Cargo-Software_Engineer-22c55e?style=flat-square&labelColor=111111"/>
+<img src="https://img.shields.io/badge/Foco-Vibecoding-f97316?style=flat-square&labelColor=111111"/>
+<img src="https://img.shields.io/badge/Mindset-Ideia_%E2%86%92_IA_%E2%86%92_Deploy-22c55e?style=flat-square&labelColor=111111"/>
+
+<a href="https://www.linkedin.com/in/jadison-silva-ribeiro-9681641a1"><img src="https://img.shields.io/badge/LinkedIn-Conectar-22c55e?style=flat-square&logo=linkedin&logoColor=white&labelColor=111111"/></a>
+<a href="mailto:jadisonribeiro1996@gmail.com"><img src="https://img.shields.io/badge/Email-Contato-f97316?style=flat-square&logo=gmail&logoColor=white&labelColor=111111"/></a>
+<a href="https://www.instagram.com/jadison_s_ribeiro"><img src="https://img.shields.io/badge/Instagram-Seguir-22c55e?style=flat-square&logo=instagram&logoColor=white&labelColor=111111"/></a>
+<img src="https://komarev.com/ghpvc/?username=JadisonRibeiro&color=f97316&style=flat-square&label=Visitas&labelColor=111111"/>
 
 </div>
 
----
+## ✦ Sobre mim
 
-## 👨‍💻 Sobre mim
+Sou **Jadison Ribeiro**, **Engenheiro de Software** e desenvolvo **com IA no centro do processo**.
 
-Sou apaixonado por **dados e inteligência artificial**. Meu trabalho é pegar dados soltos, organizar, modelar e transformar em **dashboards e insights** que ajudam a tomar decisões melhores.
+Meu foco é **vibecoding**: eu defino o problema, desenho a arquitetura e conduzo **agentes de IA** para escrever, testar e colocar código no ar. Meu papel é pensar, revisar e garantir qualidade — e o resultado são **ideias que viram produto em horas, não em semanas**.
 
-- 📊 **Análise de dados & BI** — modelagem dimensional, DAX e dashboards no **Power BI**
-- 🛠️ **Engenharia de dados** — pipelines, ETL/ELT, SQL e automação
-- 🤖 **IA & Vibecoding** — desenvolvo usando IA (Claude, agentes, MCP) para sair da ideia ao produto em tempo recorde
-- 🌐 **Web** — sites e aplicações rápidas com HTML, CSS, JavaScript e TypeScript
-- 🌱 Estudando agora: **Python para dados, dbt, cloud e agentes de IA**
+Junto isso com **análise e engenharia de dados**: modelo, transformo e conecto informação para que cada sistema também gere **decisão** — de pipelines a **dashboards no Power BI**.
 
-> ⚡ *"A inovação acontece quando a curiosidade encontra a ação."*
+```ts
+const jadison = {
+  role:     "Software Engineer",
+  mindset:  "AI-first — a IA escreve, eu arquiteto e reviso",
+  focus:    ["Vibecoding", "Agentes de IA", "Engenharia de Dados", "Análise de Dados"],
+  shipping: ["Web apps", "Landing pages", "Pipelines de dados", "Dashboards Power BI"],
+  motto:    "A inovação acontece quando a curiosidade encontra a ação.",
+};
+```
 
----
-
-## 🧰 Stack
-
-**Dados & BI**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square&logo=powerbi&logoColor=black)
-![Power Query](https://img.shields.io/badge/Power_Query-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-
-**Engenharia de dados & Cloud**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-0078D4?style=flat-square&logo=microsoft&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-**IA & Vibecoding**
-
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-191919?style=flat-square&logo=anthropic&logoColor=white)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square&logo=anthropic&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-
----
-
-## 🚀 Projetos em destaque
-
-| Projeto | Sobre | Stack |
-|---|---|---|
-| [**analytics-Jr**](https://github.com/JadisonRibeiro/analytics-Jr) | Projeto de análise de dados | TypeScript |
-| [**Anthony**](https://github.com/JadisonRibeiro/Anthony) · [🔗 ver online](https://anthony-khaki.vercel.app) | Site publicado na Vercel | HTML · CSS |
-| [**yatsar**](https://github.com/JadisonRibeiro/yatsar) | Site / aplicação web | HTML |
-| [**Rabisco**](https://github.com/JadisonRibeiro/Rabisco) | Site / aplicação web | CSS |
-
----
-
-## 📈 Estatísticas
+## 🧠 Como eu construo
 
 <div align="center">
-  <img height="165" src="https://streak-stats.demolab.com?user=JadisonRibeiro&theme=tokyonight&hide_border=true" />
+
+<img src="https://img.shields.io/badge/01-Ideia-22c55e?style=for-the-badge&labelColor=111111"/>
+<img src="https://img.shields.io/badge/%E2%86%92-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/02-Arquitetura-22c55e?style=for-the-badge&labelColor=111111"/>
+<img src="https://img.shields.io/badge/%E2%86%92-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/03-Vibecoding_com_IA-f97316?style=for-the-badge&labelColor=111111"/>
+<img src="https://img.shields.io/badge/%E2%86%92-111111?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/04-Deploy-22c55e?style=for-the-badge&labelColor=111111"/>
+
 </div>
 
----
+## 🛠️ Tech Stack
+
+### IA & Vibecoding
+
+<img src="assets/icon-claude.svg" width="48" alt="Claude"/> <img src="https://skillicons.dev/icons?i=vscode,git,github&theme=dark" height="48" alt="VS Code, Git, GitHub"/>
+
+**Ferramentas:** `Claude` · `Claude Code` · `MCP` · `Agentes de IA` · `VS Code` · `Git` · `GitHub`
+
+### Linguagens & Web
+
+<img src="https://skillicons.dev/icons?i=ts,js,py,html,css,react,vite,tailwind,nodejs&theme=dark" height="48" alt="Linguagens e web"/>
+
+**Programação:** `TypeScript` · `JavaScript` · `Python` · `SQL`<br/>
+**Web:** `HTML5` · `CSS3` · `React` · `Vite` · `Tailwind` · `Node.js`
+
+### Dados & BI
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase&theme=dark" height="48" alt="PostgreSQL, Supabase"/> <img src="assets/icon-powerbi.svg" width="48" alt="Power BI"/>
+
+**Dados:** `SQL` · `PostgreSQL` · `Supabase` · `ETL/ELT` · `Modelagem dimensional`<br/>
+**BI:** `Power BI` · `DAX` · `Power Query` · `Excel`
+
+### Deploy & Design
+
+<img src="https://skillicons.dev/icons?i=vercel,figma&theme=dark" height="48" alt="Vercel, Figma"/>
+
+**Fundamentos:** `Arquitetura de software` · `Prompt engineering` · `Code review` · `SEO` · `Acessibilidade` · `Performance web`
+
+## 📂 Projetos em destaque
+
+<div align="center">
+<a href="https://github.com/JadisonRibeiro/analytics-Jr"><img src="assets/card-analisa-jr.svg" width="49%" alt="Analisa Jr"/></a>
+<a href="https://github.com/JadisonRibeiro/Rabisco"><img src="assets/card-rabisco.svg" width="49%" alt="Rabisco Papelaria"/></a>
+<a href="https://github.com/JadisonRibeiro/yatsar"><img src="assets/card-yatsar.svg" width="49%" alt="Yatsar Social Media"/></a>
+<a href="https://github.com/JadisonRibeiro/Anthony"><img src="assets/card-anthony.svg" width="49%" alt="Anthony Bodybuilding"/></a>
+</div>
+
+<details>
+<summary><b>✦ Analisa Jr</b> — detalhes técnicos</summary>
+
+<br/>
+
+- Site de uma consultoria de analytics especializada em **Power BI**
+- **React + TypeScript + Vite**, estilizado com **Tailwind CSS**
+- Animações com **Framer Motion** e **GSAP**
+- Formulários validados com **React Hook Form + Zod**
+- Componentes acessíveis com **Radix UI**
+
+</details>
+
+<details>
+<summary><b>✦ Rabisco Papelaria</b> — detalhes técnicos</summary>
+
+<br/>
+
+- Landing page estática, **sem dependências no navegador** (4 KB de JS de produção)
+- **HTML semântico**, CSS puro com custom properties e fontes self-hosted
+- Qualidade automatizada: **ESLint**, **Prettier**, testes de acessibilidade com **axe-core** e testes visuais com **Playwright**
+- Build com **Vite**
+
+</details>
+
+<details>
+<summary><b>✦ Yatsar Social Media</b> — detalhes técnicos</summary>
+
+<br/>
+
+- Site institucional de agência: design, social media, marketing e foto & vídeo
+- **HTML, CSS e JavaScript** puros, rápidos e sem framework
+- SEO com meta tags e dados estruturados
+- Conversão direta: orçamento pelo **WhatsApp**
+
+</details>
+
+<details>
+<summary><b>✦ Anthony Bodybuilding</b> — detalhes técnicos · <a href="https://anthony-khaki.vercel.app">ver ao vivo ↗</a></summary>
+
+<br/>
+
+- Landing page para atleta de fisiculturismo, publicada na **Vercel**
+- **React + TypeScript + Vite**, sem bibliotecas de animação
+- Intro animada em **CSS puro** + `IntersectionObserver`, respeitando "reduzir movimento"
+- Formulário de contato que monta a mensagem e abre o **WhatsApp**
+
+</details>
+
+## 📈 GitHub em números
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=JadisonRibeiro&background=0A0A0A&border=22C55E&stroke=1F2937&ring=22C55E&fire=F97316&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=4ADE80&sideLabels=E5E7EB&dates=9CA3AF&border_radius=12" width="80%" alt="GitHub streak"/>
+</div>
+
+<br/>
 
 <div align="center">
 
-💬 **Bora conversar sobre dados, BI ou IA?** Me chama no [LinkedIn](https://www.linkedin.com/in/jadison-silva-ribeiro-9681641a1)!
+### 💬 Vamos construir algo juntos?
 
-<img src="https://komarev.com/ghpvc/?username=JadisonRibeiro&color=38bdf8&style=flat-square&label=Visitas" />
+Projetos com **IA**, **dados** ou um produto pra sair do papel —<br/>
+me chama no [**LinkedIn**](https://www.linkedin.com/in/jadison-silva-ribeiro-9681641a1) ou por [**email**](mailto:jadisonribeiro1996@gmail.com).
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=100&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22c55e,50:14532d,100:f97316&height=110&section=footer" width="100%"/>
 
 </div>
